@@ -33,3 +33,9 @@ loans:
   onCallSupport:
     - "800-PROD-1111"
     - "800-PROD-2222"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
